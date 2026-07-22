@@ -15,6 +15,12 @@ experience.
 
 ## Featured projects
 
+- [Project Controls Dashboard](https://github.com/alexwang-engineering/project-controls-dashboard)
+  — a local-first React 19/TypeScript earned-value management dashboard that
+  turns schedule, cost, milestone, risk and change inputs into a governed weekly
+  management position. Pure calculation domain, immutable Dexie revisions with
+  baseline-integrity guards, and 27 cross-browser Playwright journeys.
+  [Watch the 70-second demo](https://github.com/alexwang-engineering/project-controls-dashboard/releases/tag/v0.1.0).
 - [Calorie Snap](https://github.com/alexwang-engineering/calorie-snap) — a
   React/TypeScript food tracker with an Anthropic tool-calling workflow, Open
   Food Facts grounding and an eight-case prompt-evaluation harness.
