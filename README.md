@@ -1,9 +1,10 @@
 # Hi, I'm Alex Wang
 
-I am a Mechatronics Engineering graduate from Lancaster University building
-AI-enabled and local-first software. My work combines TypeScript/React, Python
-and C++ with automated testing, control systems and practical engineering-site
-experience.
+I am studying for an MSc in Engineering with Management at King's College
+London, after a BEng (Hons) in Mechatronics Engineering at Lancaster University.
+I build AI-enabled and local-first software in TypeScript/React and Python,
+backed by automated testing, and I bring practical engineering-site and
+project-controls experience.
 
 ## What I build
 
@@ -21,6 +22,12 @@ experience.
   management position. Pure calculation domain, immutable Dexie revisions with
   baseline-integrity guards, and 27 cross-browser Playwright journeys.
   [Watch the 70-second demo](https://github.com/alexwang-engineering/project-controls-dashboard/releases/tag/v0.1.0).
+- [Project M](https://github.com/alexwang-engineering/project-m) — a
+  Next.js/Supabase learning management system built to replace a legacy Moodle
+  platform: tag-scoped content, quizzes, assignments and a gradebook, with
+  Postgres row-level security as the only authorisation layer, a nonce-based
+  CSP, and a CI gate covering lint, typecheck, unit, end-to-end and pgTAP
+  database tests.
 - [Calorie Snap](https://github.com/alexwang-engineering/calorie-snap) — a
   React/TypeScript food tracker with an Anthropic tool-calling workflow, Open
   Food Facts grounding and an eight-case prompt-evaluation harness.
@@ -33,8 +40,10 @@ experience.
 
 ## Technical focus
 
-TypeScript · React · Python · C++ · Node.js · Electron · Playwright · Vitest ·
-Dexie/IndexedDB · STM32 · MATLAB · Git/GitHub
+TypeScript · React · Next.js · Python · Node.js · Electron · Supabase/Postgres ·
+Playwright · Vitest · Dexie/IndexedDB · Git/GitHub Actions
+
+Degree background: C++, STM32 microcontrollers, MATLAB and control systems.
 
 ## Connect
 
