@@ -47,4 +47,4 @@ Degree background: C++, STM32 microcontrollers, MATLAB and control systems.
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/AlexWang2005)
+[Website](https://alexwang-engineering.github.io) · [LinkedIn](https://www.linkedin.com/in/AlexWang2005) · Alex_wang2005@outlook.com
