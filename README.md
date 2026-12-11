@@ -1,50 +1,33 @@
 # Hi, I'm Alex Wang
 
-I am studying for an MSc in Engineering with Management at King's College
-London, after a BEng (Hons) in Mechatronics Engineering at Lancaster University.
-I build AI-enabled and local-first software in TypeScript/React and Python,
-backed by automated testing, and I bring practical engineering-site and
-project-controls experience.
+MSc Engineering with Management student at King's College London, after a
+BEng (Hons) in Mechatronics Engineering at Lancaster University and two
+placements on HS2. I am working towards a 2027 graduate role in project
+management or project controls, and I build my own software alongside.
 
-## What I build
+My website, with screenshots of each project:
+[alexwang-engineering.github.io](https://alexwang-engineering.github.io)
 
-- AI application workflows with LLM tool calling, prompt evaluation and
-  source-grounded data.
-- Local-first desktop and mobile applications with validated data pipelines.
-- Engineering tools that turn schedule, cost, risk and change data into clear
-  management decisions.
+## Projects
 
-## Featured projects
+Each one runs in the browser; links go to the live version and the code.
 
-- [Project Controls Dashboard](https://github.com/alexwang-engineering/project-controls-dashboard)
-  — a local-first React 19/TypeScript earned-value management dashboard that
-  turns schedule, cost, milestone, risk and change inputs into a governed weekly
-  management position. Pure calculation domain, immutable Dexie revisions with
-  baseline-integrity guards, and 27 cross-browser Playwright journeys.
-  [Watch the 70-second demo](https://github.com/alexwang-engineering/project-controls-dashboard/releases/tag/v0.1.0).
-- [Project M](https://github.com/alexwang-engineering/project-m) — a
-  Next.js/Supabase learning management system built to replace a legacy Moodle
-  platform: tag-scoped content, quizzes, assignments and a gradebook, with
-  Postgres row-level security as the only authorisation layer, a nonce-based
-  CSP, and a CI gate covering lint, typecheck, unit, end-to-end and pgTAP
-  database tests.
-- [Calorie Snap](https://github.com/alexwang-engineering/calorie-snap) — a
-  React/TypeScript food tracker with an Anthropic tool-calling workflow, Open
-  Food Facts grounding and an eight-case prompt-evaluation harness.
-- [ToolRadar](https://github.com/alexwang-engineering/toolradar) — a Python
-  desktop application that gathers, ranks and categorises developer tools from
-  multiple sources.
-- [Music Planet](https://github.com/alexwang-engineering/music-planet) — an
-  Electron desktop music player with a custom Three.js/WebGL interface and
-  privacy-aware log sanitisation.
+| Project | What it does | Try it |
+|---|---|---|
+| [Nebula music player](https://github.com/alexwang-engineering/music-planet) | A desktop music player where the scene moves with the song and takes its colours from the album cover. Electron, Three.js and WebGL. | [Open](https://alexwang-engineering.github.io/music-planet/) |
+| [Project Controls Dashboard](https://github.com/alexwang-engineering/project-controls-dashboard) | A weekly project position: delivery confidence, decisions needed, earned value (SPI, CPI, EAC) against tolerance, key dates, early warnings and change control. Follows the UK Government project delivery standard and IPA guidance. React and TypeScript. | [Open](https://alexwang-engineering.github.io/project-controls-dashboard/) |
+| [Calorie Snap](https://github.com/alexwang-engineering/calorie-snap) | A food tracker built around the UK front-of-pack nutrition label, with food data from Open Food Facts and USDA FoodData Central and an AI meal parser. React and TypeScript. | [Open](https://alexwang-engineering.github.io/calorie-snap/) |
+| [ToolRadar](https://github.com/alexwang-engineering/toolradar) | Collects developer tools from GitHub and Hacker News, removes duplicates and ranks them by category. The web version refreshes every Monday. Python. | [Open](https://alexwang-engineering.github.io/toolradar/) |
+| [Project M](https://github.com/alexwang-engineering/project-m) | A learning management system with content, quizzes, assignments and a gradebook. Next.js and Supabase. | Code only |
 
-## Technical focus
+## Tools I use
 
-TypeScript · React · Next.js · Python · Node.js · Electron · Supabase/Postgres ·
-Playwright · Vitest · Dexie/IndexedDB · Git/GitHub Actions
+TypeScript, React, Python, Electron, Swift, Playwright, Vitest and GitHub
+Actions. From my degree: C++, STM32 microcontrollers, MATLAB and control
+systems.
 
-Degree background: C++, STM32 microcontrollers, MATLAB and control systems.
+## Contact
 
-## Connect
-
-[Website](https://alexwang-engineering.github.io) · [LinkedIn](https://www.linkedin.com/in/AlexWang2005) · Alex_wang2005@outlook.com
+[Website](https://alexwang-engineering.github.io) ·
+[LinkedIn](https://www.linkedin.com/in/AlexWang2005) ·
+Alex_wang2005@outlook.com
